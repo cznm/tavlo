@@ -18,6 +18,8 @@ export function BottomNav() {
 
   const isMessagesActive = location.pathname.startsWith('/messages');
   const isProfileActive = location.pathname === '/profile';
+  const isChatThread = /^\/messages\/.+/.test(location.pathname);
+  if (isChatThread) return null;
 
   return (
     <nav
