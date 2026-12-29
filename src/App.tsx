@@ -1,8 +1,9 @@
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+﻿import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { AuthErrorBanner } from './components/AuthErrorBanner';
 import { AuthModal } from './components/AuthModal';
 import { BottomNav } from './components/BottomNav';
 import { CallOverlay } from './components/CallOverlay';
+import InstallPrompt from './components/InstallPrompt';
 import { ResetPasswordModal } from './components/ResetPasswordModal';
 import { SetupBanner } from './components/SetupBanner';
 import { TopHeader } from './components/TopHeader';
@@ -46,6 +47,7 @@ function AppShell() {
       <AuthModal />
       <ResetPasswordModal />
       <CallOverlay />
+      <InstallPrompt />
     </div>
   );
 }
@@ -63,3 +65,4 @@ export function App() {
 }
 
 export default App;
+
