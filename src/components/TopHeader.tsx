@@ -71,7 +71,7 @@ export function TopHeader() {
   };
 
   return (
-    <header className="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-md pt-safe">
       <div className="mx-auto flex h-14 max-w-[600px] items-center justify-between px-4">
         <Link
           to="/"
@@ -99,7 +99,7 @@ export function TopHeader() {
                 to="/notifications"
                 title="Notifications"
                 aria-label="Notifications"
-                className="relative flex h-8 w-8 items-center justify-center rounded-full text-zinc-400 transition hover:bg-zinc-900 hover:text-zinc-100 outline-none focus-visible:outline-none"
+                className="relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-zinc-400 transition hover:bg-zinc-900 hover:text-zinc-100 outline-none focus-visible:outline-none"
               >
                 <Bell className="h-4 w-4" />
                 {hasUnread && (

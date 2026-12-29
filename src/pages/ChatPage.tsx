@@ -1231,7 +1231,7 @@ export function ChatPage() {
       ) : (
         <form
           onSubmit={handleSend}
-          className="flex shrink-0 items-center gap-2 border-t border-zinc-800/80 bg-[#09090b] px-4 py-3"
+          className="flex shrink-0 items-center gap-2 border-t border-zinc-800/80 bg-[#09090b] px-4 pt-3 pb-safe"
         >
           <input
             ref={inputRef}
